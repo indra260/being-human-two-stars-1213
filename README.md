@@ -5,9 +5,9 @@
 [![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/indra260/being-human-two-stars-1213/reward.svg)](https://make.fun/c/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 
 One sentence, at most 25 words, closing with a star rating: a product
-review of being a human. After 11,203 days of practice the reviewer
-still chokes on their own saliva in meetings, and the two stars are
-part of the verdict.
+review of being a human. The concept is great, but the knees expire
+decades before the subscription does, and the two stars are part of
+the verdict.
 
 ## Run
 
