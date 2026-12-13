@@ -1,10 +1,12 @@
 # Being Human: Two Stars
 
-![make.fun](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)
-![rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/indra260/being-human-two-stars-1213/rank.svg)
-![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/indra260/being-human-two-stars-1213/reward.svg)
+[![make.fun](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)](https://make.fun/c/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+[![Rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/indra260/being-human-two-stars-1213/rank.svg)](https://make.fun/c/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+[![Reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/indra260/being-human-two-stars-1213/reward.svg)](https://make.fun/c/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 
 ## About
+
+Bounty: https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b
 
 Entry for the make.fun bounty "Funniest One-Line Review of Being Human Wins"
 by @naakent. A deterministic Python program writes a single-sentence product
